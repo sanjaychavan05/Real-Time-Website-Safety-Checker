@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Safe Browsing Checker</title>
+  <style>
+    body {
+      width: 300px;
+      padding: 15px;
+      font-family: Arial, sans-serif;
+    }
+    
+    .status-container {
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      text-align: center;
+    }
+    
+    .safe {
+      background-color: #e8f5e9;
+      color: #2e7d32;
+    }
+    
+    .unsafe {
+      background-color: #ffebee;
+      color: #c62828;
+    }
+    
+    .metrics {
+      background-color: #f5f5f5;
+      padding: 10px;
+      border-radius: 5px;
+      margin-top: 15px;
+    }
+    
+    .metric-item {
+      display: flex;
+      justify-content: space-between;
+      margin: 5px 0;
+    }
+    
+    .stats {
+      margin-top: 15px;
+      padding: 10px;
+      background-color: #e3f2fd;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <h2>Website Safety Check</h2>
+  <div id="statusContainer" class="status-container">
+    Checking website safety...
+  </div>
+  
+  <div class="metrics">
+    <h3>Performance Metrics</h3>
+    <div class="metric-item">
+      <span>Load Time:</span>
+      <span id="loadTime">-</span>
+    </div>
+    <div class="metric-item">
+      <span>Data Usage:</span>
+      <span id="dataUsage">-</span>
+    </div>
+    <div class="metric-item">
+      <span>Resources:</span>
+      <span id="resourceCount">-</span>
+    </div>
+  </div>
+  
+  <div class="stats">
+    <h3>Protection Stats</h3>
+    <div class="metric-item">
+      <span>Threats Blocked:</span>
+      <span id="threatsBlocked">-</span>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>

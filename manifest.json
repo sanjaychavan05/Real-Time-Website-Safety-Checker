@@ -1,0 +1,28 @@
+{
+  "manifest_version": 2,
+  "name": "Safe Browsing Checker",
+  "version": "1.0",
+  "description": "Checks website safety and monitors performance",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "notifications",
+    "webRequest",
+    "webRequestBlocking",
+    "webNavigation",
+    "<all_urls>"
+  ],
+  "background": {
+    "scripts": ["background.js"],
+    "persistent": true
+  },
+  "browser_action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icon48.png"
+    }
+  },
+  "icons": {
+    "48": "icon48.png"
+  }
+}
